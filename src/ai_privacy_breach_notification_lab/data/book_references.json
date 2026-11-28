@@ -1,0 +1,50 @@
+{
+  "note": "Non-executable reference cards. Each summarizes what the book states, with its section. The book itself says to confirm current law before relying on any summary. Not legal advice.",
+  "references": [
+    {
+      "id": "states-general",
+      "book": "15.1, 39.6",
+      "summary": "All fifty states, the District of Columbia, and U.S. territories have breach-notification laws. They do not use one common definition of a breach or one common deadline; they differ on covered information, encryption, risk-of-harm thresholds, timing, content, regulator and consumer-reporting-agency notice, substitute notice and penalties."
+    },
+    {
+      "id": "ny-shield",
+      "book": "15.4",
+      "summary": "New York SHIELD Act: a breach may include unauthorized access that compromises private information; the Act also requires reasonable administrative, technical and physical safeguards. A written decision not to notify based on a low likelihood of misuse must be preserved; additional reporting duties may apply for incidents affecting more than 500 New York residents."
+    },
+    {
+      "id": "washington",
+      "book": "15.4, 15.13",
+      "summary": "Washington: notice to affected residents generally must be made as expediently as possible and no more than 30 calendar days after discovery, subject to statutory delay provisions. The statute also addresses notice to the attorney general for specified incidents and requires a data custodian to notify the owner or licensee."
+    },
+    {
+      "id": "massachusetts",
+      "book": "15.4",
+      "summary": "Massachusetts: a written information security program under 201 CMR 17.00 and specific disposal requirements; media must be destroyed or erased so the information cannot be read or reconstructed."
+    },
+    {
+      "id": "hipaa-bnr",
+      "book": "29.7, 39.6",
+      "summary": "HIPAA Breach Notification Rule: applies to covered entities and business associates for breaches of unsecured protected health information. Individual notice without unreasonable delay and no later than 60 calendar days after discovery; HHS notice with timing depending partly on the number affected; media notice may be required above 500 residents of a state or jurisdiction; business associates notify covered entities. Not a general deadline for all U.S. data incidents."
+    },
+    {
+      "id": "ftc-hbnr",
+      "book": "39.6",
+      "summary": "FTC Health Breach Notification Rule (amendments effective July 29, 2024): vendors of personal health records and related entities, including certain health apps outside HIPAA. Individual notice without unreasonable delay and no later than 60 calendar days after discovery; for 500 or more individuals, FTC notice at the same time as individual notice; media notice in some situations."
+    },
+    {
+      "id": "ftc-safeguards",
+      "book": "39.6",
+      "summary": "FTC Safeguards Rule: covered financial institutions under FTC jurisdiction notify the FTC as soon as possible and no later than 30 days after discovery of a notification event, generally unauthorized acquisition of unencrypted customer information affecting at least 500 consumers. Unauthorized access is treated as acquisition unless reliable evidence shows otherwise; encrypted information may count as unencrypted when the key was accessed."
+    },
+    {
+      "id": "sec-8k-105",
+      "book": "39.6",
+      "summary": "SEC: domestic public-company registrants generally file Form 8-K Item 1.05 within four business days after determining that a cybersecurity incident is material, subject to the rule's limited delay process. The clock runs from the materiality determination, which must be made without unreasonable delay."
+    },
+    {
+      "id": "contracts",
+      "book": "15.12, 39.6",
+      "summary": "Vendor agreements may require notice within a shorter period than a statute, such as 24 or 48 hours. A contract does not replace statutory analysis, and a vendor's notice to its customer does not satisfy the customer's own obligations."
+    }
+  ]
+}

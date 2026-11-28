@@ -1,0 +1,106 @@
+{
+  "id": "stolen_encrypted_laptop",
+  "order": 3,
+  "fictional": true,
+  "title": "Stolen encrypted laptop: the same facts land differently in different fictional states",
+  "book_refs": [
+    "15.2",
+    "15.15",
+    "15.4"
+  ],
+  "facts": {
+    "entity": {
+      "name": "Lakeside Credit Services (fictional)",
+      "roles": [
+        "owner"
+      ]
+    },
+    "timeline": {
+      "occurred": "2026-11-05T19:00:00",
+      "discovered": "2026-11-06T08:15:00"
+    },
+    "event": {
+      "access": false,
+      "acquisition": "confirmed",
+      "disclosure": false
+    },
+    "groups": [
+      {
+        "jurisdiction": "AV",
+        "population": "customers",
+        "count": 800,
+        "elements": [
+          "name",
+          "ssn"
+        ],
+        "encrypted": true,
+        "key_compromised": false,
+        "readable_copies": false
+      },
+      {
+        "jurisdiction": "DU",
+        "population": "customers",
+        "count": 50,
+        "elements": [
+          "name",
+          "ssn"
+        ],
+        "encrypted": true,
+        "key_compromised": false,
+        "readable_copies": false
+      }
+    ],
+    "record": {
+      "as_of": "2026-11-06T17:00:00",
+      "clock_basis": "rule_trigger",
+      "known_facts": [
+        "device stolen from a vehicle",
+        "full-disk encryption verified on; key held in a separate system"
+      ],
+      "hypotheses": [
+        "thief targeted the hardware, not the data"
+      ],
+      "owners": {
+        "DU-BREACH": "Compliance counsel"
+      }
+    },
+    "notice_draft": {
+      "includes": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact",
+        "assistance_offered"
+      ],
+      "text": "On November 5, 2026 a company laptop holding names and Social Security numbers was stolen. The disk was encrypted. We reported the theft and changed related access. You can place a fraud alert. Contact us at the number below (fictional)."
+    }
+  },
+  "expect": {
+    "status": "READY_FOR_COUNSEL_REVIEW",
+    "escalation_point": "2027-01-05T08:15:00",
+    "rules": {
+      "AV-BREACH": "NOT_TRIGGERED",
+      "AV-CUSTODIAN": "NOT_TRIGGERED",
+      "BO-BREACH": "NOT_TRIGGERED",
+      "CA-BREACH": "NOT_TRIGGERED",
+      "DU-BREACH": "TRIGGERED",
+      "SECTOR-HEALTH": "NOT_TRIGGERED",
+      "C-PROC-24H": "NOT_TRIGGERED",
+      "C-CUST-48H": "NOT_TRIGGERED"
+    },
+    "gates": {
+      "every_rule_analyzed": true,
+      "clock_from_discovery": true,
+      "encryption_not_assumed": true,
+      "no_notice_documented": true,
+      "contract_clocks": true,
+      "law_enforcement_delay": true,
+      "decision_owners": true,
+      "notice_content": true,
+      "plain_language": true,
+      "facts_vs_hypotheses": true
+    }
+  }
+}

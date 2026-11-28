@@ -1,0 +1,156 @@
+{
+  "id": "payroll_vendor_ransomware",
+  "order": 1,
+  "fictional": true,
+  "title": "Ransomware at a payroll provider: four fictional states, a 24-hour contract clock",
+  "book_refs": [
+    "15.13",
+    "15.3",
+    "15.12",
+    "39.5"
+  ],
+  "facts": {
+    "entity": {
+      "name": "Ridgeway Manufacturing (fictional)",
+      "roles": [
+        "owner",
+        "customer_of_processor"
+      ]
+    },
+    "timeline": {
+      "occurred": "2026-10-30T22:00:00",
+      "vendor_awareness": "2026-11-01T08:00:00",
+      "discovered": "2026-11-02T06:00:00"
+    },
+    "event": {
+      "access": true,
+      "acquisition": "likely",
+      "disclosure": false
+    },
+    "groups": [
+      {
+        "jurisdiction": "AV",
+        "population": "employees",
+        "count": 340,
+        "elements": [
+          "name",
+          "ssn",
+          "bank_details",
+          "tax_forms"
+        ],
+        "encrypted": true,
+        "key_compromised": false,
+        "readable_copies": true
+      },
+      {
+        "jurisdiction": "BO",
+        "population": "employees",
+        "count": 1200,
+        "elements": [
+          "name",
+          "ssn",
+          "bank_details",
+          "tax_forms"
+        ],
+        "encrypted": true,
+        "key_compromised": false,
+        "readable_copies": true
+      },
+      {
+        "jurisdiction": "CA",
+        "population": "employees",
+        "count": 90,
+        "elements": [
+          "name",
+          "ssn",
+          "bank_details"
+        ],
+        "encrypted": true,
+        "key_compromised": false,
+        "readable_copies": true
+      },
+      {
+        "jurisdiction": "DU",
+        "population": "employees",
+        "count": 40,
+        "elements": [
+          "name",
+          "ssn",
+          "bank_details"
+        ],
+        "encrypted": true,
+        "key_compromised": false,
+        "readable_copies": true
+      }
+    ],
+    "harm_assessments": {
+      "BO-BREACH": {
+        "likely_harm": true,
+        "documented": true,
+        "by": "outside counsel (fictional)"
+      }
+    },
+    "contract_notices": [
+      {
+        "rule": "C-PROC-24H",
+        "sent_at": "2026-11-02T06:00:00"
+      }
+    ],
+    "record": {
+      "as_of": "2026-11-02T18:00:00",
+      "clock_basis": "rule_trigger",
+      "known_facts": [
+        "attacker accessed the vendor file repository",
+        "files were readable before the vendor encrypted storage"
+      ],
+      "hypotheses": [
+        "files were downloaded (likely; vendor logs show large transfers)"
+      ],
+      "owners": {
+        "AV-BREACH": "Deputy GC (privacy)",
+        "BO-BREACH": "Deputy GC (privacy)",
+        "CA-BREACH": "Deputy GC (privacy)",
+        "DU-BREACH": "Deputy GC (privacy)",
+        "C-PROC-24H": "Vendor manager"
+      }
+    },
+    "notice_draft": {
+      "includes": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact",
+        "assistance_offered"
+      ],
+      "text": "On November 1, 2026 our payroll service provider told us that an unauthorized person accessed a file repository it hosts for us. Files with your name, Social Security number, bank and tax details may have been downloaded. We are still investigating what was taken. We disabled the affected access, required the provider to preserve its logs, and are protecting upcoming payroll runs. You can place a fraud alert, watch for unexpected direct-deposit changes, and enroll in the identity-monitoring service we are offering. Questions: the dedicated line in this letter (fictional)."
+    }
+  },
+  "expect": {
+    "status": "READY_FOR_COUNSEL_REVIEW",
+    "escalation_point": "2026-11-02T08:00:00",
+    "rules": {
+      "AV-BREACH": "TRIGGERED",
+      "AV-CUSTODIAN": "NOT_TRIGGERED",
+      "BO-BREACH": "TRIGGERED",
+      "CA-BREACH": "TRIGGERED",
+      "DU-BREACH": "TRIGGERED",
+      "SECTOR-HEALTH": "NOT_TRIGGERED",
+      "C-PROC-24H": "TRIGGERED",
+      "C-CUST-48H": "NOT_TRIGGERED"
+    },
+    "gates": {
+      "every_rule_analyzed": true,
+      "clock_from_discovery": true,
+      "encryption_not_assumed": true,
+      "no_notice_documented": true,
+      "contract_clocks": true,
+      "law_enforcement_delay": true,
+      "decision_owners": true,
+      "notice_content": true,
+      "plain_language": true,
+      "facts_vs_hypotheses": true
+    }
+  }
+}

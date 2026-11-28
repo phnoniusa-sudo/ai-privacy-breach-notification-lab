@@ -1,0 +1,350 @@
+{
+  "note": "FICTIONAL rule matrix for teaching. These jurisdictions do not exist and these rules are not real law. They vary along the dimensions the book lists in 15.4 and 39.5.",
+  "default_internal_target_days": 10,
+  "rules": [
+    {
+      "id": "AV-BREACH",
+      "name": "State of Avalon breach statute (fictional)",
+      "kind": "state",
+      "fictional": true,
+      "jurisdiction": "AV",
+      "covered_roles": [
+        "owner",
+        "licensee"
+      ],
+      "covered_data": [
+        [
+          "name",
+          "ssn"
+        ],
+        [
+          "name",
+          "account_number",
+          "access_code"
+        ],
+        [
+          "credentials"
+        ],
+        [
+          "name",
+          "health"
+        ],
+        [
+          "name",
+          "biometric"
+        ]
+      ],
+      "event_test": "access_or_acquisition",
+      "encryption_exception": true,
+      "harm_threshold": false,
+      "deadline": {
+        "type": "fixed_days",
+        "days": 30,
+        "clock_start": "discovery",
+        "text": "as expediently as possible and within 30 days of discovery (fictional)"
+      },
+      "recipients": [
+        "individuals"
+      ],
+      "regulator_threshold": 500,
+      "threshold_recipients": [
+        "Avalon attorney general (fictional)"
+      ],
+      "content": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact"
+      ]
+    },
+    {
+      "id": "AV-CUSTODIAN",
+      "name": "State of Avalon custodian-to-owner duty (fictional)",
+      "kind": "state",
+      "fictional": true,
+      "jurisdiction": "AV",
+      "covered_roles": [
+        "custodian"
+      ],
+      "covered_data": [
+        [
+          "name",
+          "ssn"
+        ],
+        [
+          "name",
+          "account_number",
+          "access_code"
+        ],
+        [
+          "credentials"
+        ]
+      ],
+      "event_test": "access_or_acquisition",
+      "encryption_exception": true,
+      "deadline": {
+        "type": "without_unreasonable_delay",
+        "internal_target_days": 1,
+        "clock_start": "discovery",
+        "text": "notify the owner or licensee immediately (fictional)"
+      },
+      "recipients": [
+        "data owner"
+      ],
+      "content": [
+        "what_happened",
+        "dates",
+        "information_types"
+      ]
+    },
+    {
+      "id": "BO-BREACH",
+      "name": "State of Borealis breach statute (fictional)",
+      "kind": "state",
+      "fictional": true,
+      "jurisdiction": "BO",
+      "covered_roles": [
+        "owner",
+        "licensee"
+      ],
+      "covered_data": [
+        [
+          "name",
+          "ssn"
+        ],
+        [
+          "name",
+          "drivers_license"
+        ]
+      ],
+      "event_test": "acquisition",
+      "encryption_exception": true,
+      "harm_threshold": true,
+      "deadline": {
+        "type": "without_unreasonable_delay",
+        "internal_target_days": 10,
+        "clock_start": "discovery",
+        "text": "without unreasonable delay; no fixed outer limit (fictional)"
+      },
+      "recipients": [
+        "individuals"
+      ],
+      "cra_threshold": 1000,
+      "content": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact"
+      ]
+    },
+    {
+      "id": "CA-BREACH",
+      "name": "State of Cascadia breach statute (fictional)",
+      "kind": "state",
+      "fictional": true,
+      "jurisdiction": "CA",
+      "covered_roles": [
+        "owner",
+        "licensee"
+      ],
+      "covered_data": [
+        [
+          "name",
+          "ssn"
+        ],
+        [
+          "name",
+          "health"
+        ],
+        [
+          "name",
+          "biometric"
+        ],
+        [
+          "credentials"
+        ]
+      ],
+      "event_test": "access_or_acquisition",
+      "encryption_exception": true,
+      "allows_le_delay": true,
+      "deadline": {
+        "type": "fixed_days",
+        "days": 45,
+        "clock_start": "discovery",
+        "text": "within 45 days of discovery, subject to a documented law-enforcement delay (fictional)"
+      },
+      "recipients": [
+        "individuals"
+      ],
+      "regulator_threshold": 250,
+      "threshold_recipients": [
+        "Cascadia privacy commission (fictional)"
+      ],
+      "content": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact",
+        "assistance_offered"
+      ]
+    },
+    {
+      "id": "DU-BREACH",
+      "name": "Commonwealth of Dunmore breach statute (fictional)",
+      "kind": "state",
+      "fictional": true,
+      "jurisdiction": "DU",
+      "covered_roles": [
+        "owner",
+        "licensee"
+      ],
+      "covered_data": [
+        [
+          "name",
+          "ssn"
+        ],
+        [
+          "name",
+          "account_number",
+          "access_code"
+        ]
+      ],
+      "event_test": "acquisition",
+      "access_presumes_acquisition": true,
+      "encryption_exception": false,
+      "allows_le_delay": true,
+      "deadline": {
+        "type": "without_unreasonable_delay",
+        "outer_days": 60,
+        "internal_target_days": 14,
+        "clock_start": "discovery",
+        "text": "without unreasonable delay and no later than 60 days (fictional)"
+      },
+      "recipients": [
+        "individuals",
+        "Dunmore consumer protection office (fictional)"
+      ],
+      "content": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact"
+      ]
+    },
+    {
+      "id": "SECTOR-HEALTH",
+      "name": "Fictional sector health-record rule",
+      "kind": "sector",
+      "fictional": true,
+      "jurisdiction": "*",
+      "covered_roles": [
+        "covered_entity",
+        "phr_vendor"
+      ],
+      "covered_data": [
+        [
+          "name",
+          "health"
+        ],
+        [
+          "health_record_id"
+        ]
+      ],
+      "event_test": "unauthorized_disclosure",
+      "encryption_exception": true,
+      "deadline": {
+        "type": "without_unreasonable_delay",
+        "outer_days": 60,
+        "internal_target_days": 15,
+        "clock_start": "discovery",
+        "text": "without unreasonable delay, outer limit 60 days (fictional)"
+      },
+      "recipients": [
+        "individuals"
+      ],
+      "regulator_threshold": 500,
+      "threshold_recipients": [
+        "sector regulator (fictional)",
+        "media"
+      ],
+      "content": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact",
+        "assistance_offered"
+      ]
+    },
+    {
+      "id": "C-PROC-24H",
+      "name": "Processor-to-customer incident notice, 24 hours (contract, fictional)",
+      "kind": "contract",
+      "fictional": true,
+      "jurisdiction": "*",
+      "covered_roles": [
+        "customer_of_processor"
+      ],
+      "covered_data": [
+        []
+      ],
+      "event_test": "access_or_acquisition",
+      "deadline": {
+        "type": "fixed_hours",
+        "hours": 24,
+        "clock_start": "vendor_awareness",
+        "text": "initial notice within 24 hours of vendor awareness, before facts are complete"
+      },
+      "recipients": [
+        "customer (from processor)"
+      ],
+      "content": [
+        "systems",
+        "data_types",
+        "people",
+        "locations",
+        "timeline",
+        "containment",
+        "known_recipients"
+      ]
+    },
+    {
+      "id": "C-CUST-48H",
+      "name": "Service-provider notice to enterprise customers, 48 hours (contract, fictional)",
+      "kind": "contract",
+      "fictional": true,
+      "jurisdiction": "*",
+      "covered_roles": [
+        "service_provider_to_customers"
+      ],
+      "covered_data": [
+        []
+      ],
+      "event_test": "access_or_acquisition",
+      "deadline": {
+        "type": "fixed_hours",
+        "hours": 48,
+        "clock_start": "discovery",
+        "text": "notify affected enterprise customers within 48 hours of discovery"
+      },
+      "recipients": [
+        "enterprise customers"
+      ],
+      "content": [
+        "what_happened",
+        "information_types",
+        "containment",
+        "contact"
+      ]
+    }
+  ]
+}

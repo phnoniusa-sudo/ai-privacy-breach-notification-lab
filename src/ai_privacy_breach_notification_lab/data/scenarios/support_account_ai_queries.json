@@ -1,0 +1,130 @@
+{
+  "id": "support_account_ai_queries",
+  "order": 4,
+  "fictional": true,
+  "title": "Compromised support account uses an internal AI assistant to search customer histories (39.10)",
+  "book_refs": [
+    "39.10",
+    "39.6",
+    "15.15",
+    "29.7"
+  ],
+  "facts": {
+    "entity": {
+      "name": "Summit Telecom (fictional)",
+      "roles": [
+        "owner",
+        "service_provider_to_customers"
+      ]
+    },
+    "timeline": {
+      "occurred": "2026-11-12T01:00:00",
+      "discovered": "2026-11-13T10:00:00"
+    },
+    "event": {
+      "access": true,
+      "acquisition": "unknown",
+      "disclosure": false
+    },
+    "groups": [
+      {
+        "jurisdiction": "AV",
+        "population": "customers",
+        "count": 2300,
+        "elements": [
+          "name",
+          "account_number",
+          "access_code"
+        ],
+        "encrypted": false
+      },
+      {
+        "jurisdiction": "BO",
+        "population": "customers",
+        "count": 1500,
+        "elements": [
+          "name",
+          "ssn"
+        ],
+        "encrypted": false
+      },
+      {
+        "jurisdiction": "DU",
+        "population": "customers",
+        "count": 600,
+        "elements": [
+          "name",
+          "account_number",
+          "access_code"
+        ],
+        "encrypted": false
+      }
+    ],
+    "law_enforcement_delay": {
+      "requested": true,
+      "written": false,
+      "official": "detective (phone call)"
+    },
+    "contract_notices": [
+      {
+        "rule": "C-CUST-48H",
+        "sent_at": "2026-11-14T09:00:00"
+      }
+    ],
+    "record": {
+      "as_of": "2026-11-13T20:00:00",
+      "clock_basis": "forensics_complete",
+      "known_facts": [
+        "unusual query volume across many accounts via the assistant",
+        "no bulk export visible yet"
+      ],
+      "hypotheses": [
+        "records viewed may have been copied manually"
+      ],
+      "owners": {
+        "AV-BREACH": "Privacy counsel",
+        "BO-BREACH": "Privacy counsel",
+        "DU-BREACH": "Privacy counsel",
+        "C-CUST-48H": "Account management lead"
+      }
+    },
+    "notice_draft": {
+      "includes": [
+        "what_happened",
+        "dates",
+        "information_types",
+        "steps_taken",
+        "steps_individuals_can_take",
+        "contact",
+        "assistance_offered"
+      ],
+      "text": "On November 13, 2026 we found that someone used a support employee's credentials to look up customer account details through an internal tool. We disabled the account, reset sessions and preserved logs. We are still determining which records were viewed or copied. Watch for suspicious account activity and contact us at the number below (fictional)."
+    }
+  },
+  "expect": {
+    "status": "GAPS",
+    "escalation_point": "2026-11-15T10:00:00",
+    "rules": {
+      "AV-BREACH": "TRIGGERED",
+      "AV-CUSTODIAN": "NOT_TRIGGERED",
+      "BO-BREACH": "NEEDS_COUNSEL",
+      "CA-BREACH": "NOT_TRIGGERED",
+      "DU-BREACH": "TRIGGERED",
+      "SECTOR-HEALTH": "NOT_TRIGGERED",
+      "C-PROC-24H": "NOT_TRIGGERED",
+      "C-CUST-48H": "TRIGGERED"
+    },
+    "gates": {
+      "every_rule_analyzed": true,
+      "clock_from_discovery": false,
+      "encryption_not_assumed": true,
+      "no_notice_documented": true,
+      "contract_clocks": true,
+      "law_enforcement_delay": false,
+      "decision_owners": true,
+      "notice_content": true,
+      "plain_language": true,
+      "facts_vs_hypotheses": true
+    }
+  }
+}
